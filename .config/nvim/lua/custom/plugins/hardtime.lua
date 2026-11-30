@@ -8,6 +8,7 @@ require("hardtime").setup({
 		["<Left>"] = false,
 		["<Right>"] = false,
 	},
+	disable_mouse = false,
 })
 
 
