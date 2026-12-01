@@ -25,5 +25,5 @@ fi
 
 # The item invoking this script (name $NAME) will get its icon and label
 # updated with the current battery status
-sketchybar --set "$NAME" label="[ $ICON ${PERCENTAGE}% ]"
+sketchybar --set "$NAME" label="[$ICON ${PERCENTAGE}%]"
 

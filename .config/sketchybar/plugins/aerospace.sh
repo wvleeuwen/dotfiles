@@ -6,7 +6,7 @@ set --
 for mid in $(aerospace list-monitors --format '%{monitor-id}'); do
   ws=$(aerospace list-workspaces --monitor "$mid" --visible)
   if [ "$mid" = "$focused" ]; then
-    label="[ $ws ]"
+    label="[$ws]"
   else
     label="$ws"
   fi
